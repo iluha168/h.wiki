@@ -48,7 +48,7 @@ Returns Boolean - whether the first number is smaller than the second one.
 * ### Boolean Number.>(Number, Number)
 Returns Boolean - whether the first number is bigger than the second one.
 
-## Number Number.[](Number)
+## Number Number.\[\](Number)
 Returns the cartesian value at n's basis (counting from 0) as a real number, where n is the real value of the passed argument. <br>
 Examples:
 * ``5+6i+3j[1]`` is ``6``
