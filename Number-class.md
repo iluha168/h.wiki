@@ -34,7 +34,7 @@ Returns the [exponent](https://en.wikipedia.org/wiki/Quaternion#Exponential,_log
 * ### [Number](https://github.com/iluha168/h/wiki/Number-class) [Number](https://github.com/iluha168/h/wiki/Number-class).sq()
 Returns the [square](https://en.wikipedia.org/wiki/Quaternion#Hamilton_product) of the passed number
 
-## Operators:
+## Operators
 * ### [Number](https://github.com/iluha168/h/wiki/Number-class) [Number](https://github.com/iluha168/h/wiki/Number-class).+([Number](https://github.com/iluha168/h/wiki/Number-class), [Number](https://github.com/iluha168/h/wiki/Number-class) [, [Number](https://github.com/iluha168/h/wiki/Number-class)...])
 Sums up all passed numbers and returns the sum.
 * ### [Number](https://github.com/iluha168/h/wiki/Number-class) [Number](https://github.com/iluha168/h/wiki/Number-class).-([Number](https://github.com/iluha168/h/wiki/Number-class), [Number](https://github.com/iluha168/h/wiki/Number-class))
