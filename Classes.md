@@ -6,5 +6,5 @@ _Note: listed in chronological order!_
 * ### [Window class](https://github.com/iluha168/h/wiki/Window-class)
 * ### [Number class](https://github.com/iluha168/h/wiki/Number-class)
 * ### [String class](https://github.com/iluha168/h/wiki/String-class)
-* ### [Unitialized class](https://github.com/iluha168/h/wiki/Unitialized-class)
+* ### [Uninitialized class](https://github.com/iluha168/h/wiki/Uninitialized-class)
 * ### [Boolean class](https://github.com/iluha168/h/wiki/Boolean-class)
