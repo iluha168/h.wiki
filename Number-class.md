@@ -17,7 +17,7 @@ Examples:
 Sets the object to a [Number](https://github.com/iluha168/h/wiki/Number-class), and assigns value of 0.
 * ### [Uninitialized](https://github.com/iluha168/h/wiki/Uninitialized-class) [Number](https://github.com/iluha168/h/wiki/Number-class).destructor()
 Does nothing. Returns the passed object.
-* ### [String](https://github.com/iluha168/h/wiki/String-class) [Number](https://github.com/iluha168/h/wiki/Number-class).to[String](https://github.com/iluha168/h/wiki/String-class)()
+* ### [String](https://github.com/iluha168/h/wiki/String-class) [Number](https://github.com/iluha168/h/wiki/Number-class).toString()
 Returns a [String](https://github.com/iluha168/h/wiki/String-class) containing short [Number](https://github.com/iluha168/h/wiki/Number-class) literal that corresponds to the passed number.
 * ### [Number](https://github.com/iluha168/h/wiki/Number-class) [Number](https://github.com/iluha168/h/wiki/Number-class).absSq()
 Returns the squared [norm](https://en.wikipedia.org/wiki/Quaternion#Conjugation,_the_norm,_and_reciprocal) of the passed number
