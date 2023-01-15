@@ -1,0 +1,57 @@
+This page describes syntax and use of expressions and control-flow statements.
+# Basics:
+* ## expression
+Syntax:
+* Expression is defined to be any valid statement - reserved word, literal, identifier, punctuation character, etc.
+* Any number of expressions inside parentheses:
+```h
+{expression1 expression2 ... expressionN}
+```
+* Method call:
+```h
+expression.methodName(expression1, expression2, ..., expressionN)
+```
+* Binary or unary operator:
+```h
+expression1 op expression2
+```
+```h
+op expression
+```
+where ``op`` is an operator.
+* ``new``:
+```h
+new ClassName(expression1, expression2, ..., expressionN)
+```
+
+# Control flow:
+_Note: below, ``condition`` is an expression that returns Boolean._
+* ## if & else
+Syntax:
+```h
+if condition expression
+```
+or
+```h
+if condition expression else expression2
+```
+The ``if`` statement will evaluate ``expression`` only if ``condition`` is ``true``.
+Otherwise ``expression2`` is evaluated, if it was specified.
+However, if ``condition`` did not evaluate to a Boolean, corresponding runtime error is thrown.
+
+* ## while loop
+Syntax:
+```h
+while condition expression
+```
+The ``while`` statement will evaluate ``condition``.
+* If the result is ``true``, ``expression`` is evaluated, then the ``while`` statement again.
+* Else if the result is ``false``, ``expression`` is ignored.
+* However, if ``condition`` did not evaluate to a Boolean, corresponding runtime error is thrown.
+
+* ## break
+Syntax:
+```h
+break
+```
+Halts the closest while loop it is in. If there is not any, corresponding runtime error is thrown.
