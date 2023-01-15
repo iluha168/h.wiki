@@ -25,6 +25,10 @@ where ``op`` is an operator.
 ```h
 new ClassName callArguments
 ```
+* ### Indexing operation:
+```h
+expression[expression2]
+```
 
 * ## Call arguments
 Syntax:
@@ -34,7 +38,7 @@ Syntax:
 Is used in other syntax constructions, is not an expression on its own.
 
 # Control flow:
-_Note: below, ``condition`` is an expression that returns Boolean._
+_Note: below, ``condition`` is an expression that returns [Boolean](https://github.com/iluha168/h/wiki/Boolean-class)._
 * ## if & else
 Syntax:
 ```h
@@ -46,7 +50,7 @@ if condition expression else expression2
 ```
 The ``if`` statement will evaluate ``expression`` only if ``condition`` is ``true``.
 Otherwise ``expression2`` is evaluated, if it was specified.
-However, if ``condition`` did not evaluate to a Boolean, corresponding runtime error is thrown.
+However, if ``condition`` did not evaluate to a [Boolean](https://github.com/iluha168/h/wiki/Boolean-class), corresponding runtime error is thrown.
 
 * ## while loop
 Syntax:
@@ -56,7 +60,7 @@ while condition expression
 The ``while`` statement will evaluate ``condition``.
 * If the result is ``true``, ``expression`` is evaluated, then the ``while`` statement again.
 * Else if the result is ``false``, ``expression`` is ignored.
-* However, if ``condition`` did not evaluate to a Boolean, corresponding runtime error is thrown.
+* However, if ``condition`` did not evaluate to a [Boolean](https://github.com/iluha168/h/wiki/Boolean-class), corresponding runtime error is thrown.
 
 * ## break
 Syntax:
