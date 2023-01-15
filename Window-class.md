@@ -36,3 +36,6 @@ Sets current foreground [color](https://github.com/iluha168/h/wiki/Window-class#
 
 * ### [Number](https://github.com/iluha168/h/wiki/Number-class) [Window](https://github.com/iluha168/h/wiki/Window-class).foreground()
 Retrieves current foreground [color](https://github.com/iluha168/h/wiki/Window-class#methods) from the X11 server.
+
+* ### [Window](https://github.com/iluha168/h/wiki/Window-class) [Window](https://github.com/iluha168/h/wiki/Window-class).clear()
+Clears the window.
