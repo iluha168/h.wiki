@@ -3,8 +3,8 @@
 ***
 ## Built-in classes of the h programming language:
 _Note: listed in chronological order!_
-* ### [Window class](https://github.com/iluha168/h/wiki/Window-class)
-* ### [Number class](https://github.com/iluha168/h/wiki/Number-class)
-* ### [String class](https://github.com/iluha168/h/wiki/String-class)
-* ### [Uninitialized class](https://github.com/iluha168/h/wiki/Uninitialized-class)
-* ### [Boolean class](https://github.com/iluha168/h/wiki/Boolean-class)
+* ### [Window](https://github.com/iluha168/h/wiki/Window-class)
+* ### [Number](https://github.com/iluha168/h/wiki/Number-class)
+* ### [String](https://github.com/iluha168/h/wiki/String-class)
+* ### [Uninitialized](https://github.com/iluha168/h/wiki/Uninitialized-class)
+* ### [Boolean](https://github.com/iluha168/h/wiki/Boolean-class)
