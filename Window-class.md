@@ -28,8 +28,7 @@ Returns the window's [geometry](https://github.com/iluha168/h/wiki/Window-class#
 Sets pixel's color to current foreground color. Pixel's position is defined relative to window as X = [Number\[0\]](https://github.com/iluha168/h/wiki/Number-class#number-numbernumber) and Y = [Number\[1\]](https://github.com/iluha168/h/wiki/Number-class#number-numbernumber). Return value is the window itself (for chaining).
 
 * ### [Window](https://github.com/iluha168/h/wiki/Window-class) [Window](https://github.com/iluha168/h/wiki/Window-class).drawLine([Number](https://github.com/iluha168/h/wiki/Number-class))
-Draws line using current foreground color. Starting position is defined relative to window as X = [Number\[0\]](https://github.com/iluha168/h/wiki/Number-class#number-numbernumber) and Y = [Number\[1\]](https://github.com/iluha168/h/wiki/Number-class#number-numbernumber), ending position - X = [Number\[2\]](https://github.com/iluha168/h/wiki/Number-class#number-numbernumber) and Y = [Number\[3\]](https://github.com/iluha168/h/wiki/Number-class#number-numbernumber).
-Return value is the window itself (for chaining).
+Draws line using current foreground color. Starting position is defined relative to window as X = [Number\[0\]](https://github.com/iluha168/h/wiki/Number-class#number-numbernumber) and Y = [Number\[1\]](https://github.com/iluha168/h/wiki/Number-class#number-numbernumber), ending position - X = [Number\[2\]](https://github.com/iluha168/h/wiki/Number-class#number-numbernumber) and Y = [Number\[3\]](https://github.com/iluha168/h/wiki/Number-class#number-numbernumber). Return value is the window itself (for chaining).
 
 * ### [Window](https://github.com/iluha168/h/wiki/Window-class) [Window](https://github.com/iluha168/h/wiki/Window-class).foreground([Number](https://github.com/iluha168/h/wiki/Number-class))
 Sets current foreground [color](https://github.com/iluha168/h/wiki/Window-class#methods) to the passed argument. Return value is the window itself (for chaining).
@@ -38,4 +37,4 @@ Sets current foreground [color](https://github.com/iluha168/h/wiki/Window-class#
 Retrieves current foreground [color](https://github.com/iluha168/h/wiki/Window-class#methods) from the X11 server.
 
 * ### [Window](https://github.com/iluha168/h/wiki/Window-class) [Window](https://github.com/iluha168/h/wiki/Window-class).clear()
-Clears the window.
+Clears the window. Return value is the window itself (for chaining).
