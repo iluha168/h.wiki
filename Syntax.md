@@ -1,17 +1,19 @@
 This page describes syntax and use of expressions and control-flow statements.
 # Basics:
 * ## expression
+_Note: below, ``callArguments`` means [this](https://github.com/iluha168/h/wiki/Syntax#call-arguments)._
+<!-- -->
 Syntax:
 * Expression is defined to be any valid statement - reserved word, literal, identifier, punctuation character, etc.
-* Any number of expressions inside parentheses:
+* ### Any number of expressions inside parentheses:
 ```h
 {expression1 expression2 ... expressionN}
 ```
-* Method call:
+* ### Method call:
 ```h
-expression.methodName(expression1, expression2, ..., expressionN)
+expression.methodName callArguments
 ```
-* Binary or unary operator:
+* ### Binary or unary operator:
 ```h
 expression1 op expression2
 ```
@@ -19,10 +21,17 @@ expression1 op expression2
 op expression
 ```
 where ``op`` is an operator.
-* ``new``:
+* ### ``new``:
 ```h
-new ClassName(expression1, expression2, ..., expressionN)
+new ClassName callArguments
 ```
+
+* ## Call arguments
+Syntax:
+```h
+(expression1, expression2, ..., expressionN)
+```
+Is used in other syntax constructions, is not an expression on its own.
 
 # Control flow:
 _Note: below, ``condition`` is an expression that returns Boolean._
