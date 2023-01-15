@@ -4,7 +4,7 @@ h programming language is just a proof of concept.
 It is an interpreted, case-sensitive, turing-complete language based on X11 graphics.
 h's features can be found on the sidebar.
 
-For example, here is the script that draws [the mandelbrot set](https://en.wikipedia.org/wiki/Mandelbrot_set) in a window:
+For example, here is a script that draws [the mandelbrot set](https://en.wikipedia.org/wiki/Mandelbrot_set) in a window:
 ```h
 size = 300j+300k
 center = size*-0.5j
