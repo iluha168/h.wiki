@@ -9,5 +9,5 @@ _Note: listed in chronological order!_
 * ### [Uninitialized](https://github.com/iluha168/h/wiki/Uninitialized-class)
 * ### [Boolean](https://github.com/iluha168/h/wiki/Boolean-class)
 ## Classes that stay on the event loop:
-These classes do not get destroyed with the local scope. Instead they have a specific condition when to do destruct.
+These classes do not get destroyed with the local scope. Instead they have a specific condition when to destruct.
 * [Window](https://github.com/iluha168/h/wiki/Window-class) - needs to be closed by user or the script
