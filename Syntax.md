@@ -62,9 +62,16 @@ The ``while`` statement will evaluate ``condition``.
 * Else if the result is ``false``, ``expression`` is ignored.
 * However, if ``condition`` did not evaluate to a [Boolean](https://github.com/iluha168/h/wiki/Boolean-class), corresponding runtime error is thrown.
 
+* ## while && else loop
+Syntax:
+```h
+while condition expression else expression2
+```
+Regular [``while`` statement](https://github.com/iluha168/h/wiki/Syntax/_edit#while-loop) that executes ``else`` branch when ends due to [``break``](https://github.com/iluha168/h/wiki/Syntax/_edit#break).
+
 * ## break
 Syntax:
 ```h
 break
 ```
-Halts the closest while loop it is in. If there is not any, corresponding runtime error is thrown.
+Halts the closest [while loop](https://github.com/iluha168/h/wiki/Syntax/_edit#while-loop) it is in. If there is not any, corresponding runtime error is thrown.
