@@ -11,6 +11,7 @@ Examples:
 * ``1i``
 * ``+0+0i-20j+100k``
 * ``-69.420``
+* ``2 1 1 1 1 1 1``
 * ``7j-6i-1+5j + 35.78k``
 ## Methods
 * ### [Uninitialized](https://github.com/iluha168/h/wiki/Uninitialized-class) [Number](https://github.com/iluha168/h/wiki/Number-class).constructor()
