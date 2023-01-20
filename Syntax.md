@@ -37,6 +37,13 @@ Syntax:
 ```
 Is used in other syntax constructions, is not an expression on its own.
 
+# Comments
+Syntax:
+```h
+# line
+```
+Any line that starts with ``#`` is ignored by the lexer.
+
 # Control flow:
 _Note: below, ``condition`` is an expression that returns [Boolean](https://github.com/iluha168/h/wiki/Boolean-class)._
 * ## if & else
@@ -69,9 +76,26 @@ while condition expression else expression2
 ```
 Regular [``while`` statement](https://github.com/iluha168/h/wiki/Syntax/_edit#while-loop) that executes ``else`` branch when ends due to [``break``](https://github.com/iluha168/h/wiki/Syntax/_edit#break).
 
+* ## for loop
+Syntax:
+```h
+for init condition iter body
+```
+First things first, ``for`` statement will evaluate ``init`` expression. Then ``condition`` is evaluated.
+* If the result is ``true``, ``body`` and ``iter`` are evaluated, then the ``for`` statement again.
+* Else if the result is ``false``, the loop exits.
+* However, if ``condition`` did not evaluate to a [Boolean](https://github.com/iluha168/h/wiki/Boolean-class), corresponding runtime error is thrown.
+
+* ## for && else loop
+Syntax:
+```h
+for init condition iter body else expression2
+```
+Regular [``for`` statement](https://github.com/iluha168/h/wiki/Syntax/_edit#for-loop) that executes ``else`` branch when ends due to [``break``](https://github.com/iluha168/h/wiki/Syntax/_edit#break).
+
 * ## break
 Syntax:
 ```h
 break
 ```
-Halts the closest [while loop](https://github.com/iluha168/h/wiki/Syntax/_edit#while-loop) it is in. If there is not any, corresponding runtime error is thrown.
+Halts the closest loop it is in. If there is not any, corresponding runtime error is thrown. May trigger ``else`` branch of the loop.
