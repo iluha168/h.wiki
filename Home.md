@@ -16,10 +16,9 @@ RE_END = 0.6
 IM_BEGIN = -1.1
 IM_END = 1.1
 
-pos = 0+0i
-while pos[1] < size[3] {
-    pos = pos[1]*1i
-    while pos[0] < size[2] {
+
+for (pos=0) (pos[1] < size[3]) (pos=pos+1i) {
+    for (pos = pos[1]*1i) (pos[0] < size[2]) (pos=pos+1) {
         c = (RE_BEGIN + (RE_END-RE_BEGIN) * pos[0]*size[2].reciprocal()) +
             (IM_BEGIN + (IM_END-IM_BEGIN) * pos[1]*size[3].reciprocal()) * 1i
         z = c
@@ -33,9 +32,7 @@ while pos[1] < size[3] {
 
         w.foreground(c+c*1i+c*1j)
         w.drawPoint(pos)
-        pos = 1 + pos
     }
-    pos = pos + 1i
 }
 ```
 ![image](https://user-images.githubusercontent.com/44905605/212539185-7abc1789-7940-4200-8938-9d69cb718349.png)
