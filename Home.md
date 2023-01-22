@@ -30,7 +30,7 @@ for (pos=0) (pos[1] < size[3]) (pos=pos+1i) {
         }
         c = 255 * (1 - (MAX_ITER.reciprocal()*i))
 
-        w.foreground(c+c*1i+c*1j)
+        w.foreground(c+(c*1i)+(c*1j))
         w.drawPoint(pos)
     }
 }
