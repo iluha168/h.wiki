@@ -6,8 +6,7 @@ This class does not have a literal.
 ## Methods
 Notes:
 * geometry is parsed from [Number](https://github.com/iluha168/h/wiki/Number-class) as X+Y i+WIDTH j+HEIGHT k.
-* color is parsed from [Number](https://github.com/iluha168/h/wiki/Number-class) as R+G i+B j+A k. **Colors are in development and are very buggy.**
-
+* color is parsed from [Number](https://github.com/iluha168/h/wiki/Number-class) as R+G i+B j+A k.
 * ### [Uninitialized](https://github.com/iluha168/h/wiki/Uninitialized-class) [Window](https://github.com/iluha168/h/wiki/Window-class).constructor([Number](https://github.com/iluha168/h/wiki/Number-class), [String](https://github.com/iluha168/h/wiki/String-class))
 Asks X11 server to make a window with [geometry](https://github.com/iluha168/h/wiki/Window-class#methods) defined by passed [Number](https://github.com/iluha168/h/wiki/Number-class) and title being value of the passed [String](https://github.com/iluha168/h/wiki/String-class). The window is shown automatically.
 
