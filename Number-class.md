@@ -54,3 +54,7 @@ Returns the cartesian value at n's basis (counting from 0) as a real number, whe
 Examples:
 * ``5+6i+3j[1]`` is ``6``
 * ``5+6i+3j[2]`` is ``3``
+
+## Static functions
+* ### [Number](https://github.com/iluha168/h/wiki/Number-class) random()
+Returns random real value in [0; 1)
