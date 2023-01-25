@@ -5,6 +5,7 @@ _Note: below, ``callArguments`` means [this](https://github.com/iluha168/h/wiki/
 <!-- -->
 Syntax:
 * Expression is defined to be any valid statement - reserved word, literal, identifier, punctuation character, etc.
+* Any expression may be ended with a semicolon ``;``.
 * ### Any number of expressions inside parentheses:
 ```h
 {expression1 expression2 ... expressionN}
