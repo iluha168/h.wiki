@@ -36,3 +36,20 @@ for (pos=0) (pos[1] < size[3]) (pos=pos+1i) {
 }
 ```
 ![image](https://user-images.githubusercontent.com/44905605/212539185-7abc1789-7940-4200-8938-9d69cb718349.png)
+
+[Sierpiński triangle](https://en.wikipedia.org/wiki/Sierpi%C5%84ski_triangle):
+```h
+size = 400
+
+w = new Window(100+100i+(size*(1j+1k)), "Triangle!")
+v = [size*0.5, size*1i, size*(1+1i)]
+uvfactor = (size*3.46410161513775).reciprocal()*2*255
+p = v[0]
+
+while true {
+    w.foreground(((v[0]-p).abs() + ((v[1]-p).abs()*1i) + ((v[2]-p).abs()*1j))*uvfactor)
+    w.drawPoint(p)
+    p = p + ((v[p.random()*3] - p)*0.5)
+}
+```
+![image](https://user-images.githubusercontent.com/44905605/214939383-7bf7df85-604a-4049-81f9-a94cc8ea0f2b.png)
