@@ -35,7 +35,7 @@ for (pos=0) (pos[1] < size[3]) (pos=pos+1i) {
     }
 }
 ```
-![image](https://user-images.githubusercontent.com/44905605/212539185-7abc1789-7940-4200-8938-9d69cb718349.png)
+![image](https://user-images.githubusercontent.com/44905605/215181184-e2675db7-29b1-49b5-9fd6-78cbb164ec1d.png)
 
 [Sierpiński triangle](https://en.wikipedia.org/wiki/Sierpi%C5%84ski_triangle):
 ```h
