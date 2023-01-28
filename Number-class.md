@@ -56,5 +56,5 @@ Examples:
 * ``5+6i+3j[2]`` is ``3``
 
 ## Static functions
-* ### [Number](https://github.com/iluha168/h/wiki/Number-class) random()
-Returns random real value in [0; 1)
+* ### [Number](https://github.com/iluha168/h/wiki/Number-class).random()
+Returns random quaternion in tesseract [0; 1+1i+1j+1k)
