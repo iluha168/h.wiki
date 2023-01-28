@@ -15,7 +15,7 @@ _Note: this class is in [classes that stay on the event loop](https://github.com
 <!-- -->
 Frees the GC and destroys the window.
 * ### [String](https://github.com/iluha168/h/wiki/String-class) [Window](https://github.com/iluha168/h/wiki/Window-class).toString()
-Returns the string specifying the window formatted as "Window%.#", where "%" is X11 window's id and "#" is X11 window's GC.
+Returns the string specifying the window formatted as "Window%", where "%" is X11 window's handle.
 
 * ### [Uninitialized](https://github.com/iluha168/h/wiki/Uninitialized-class) [Window](https://github.com/iluha168/h/wiki/Window-class).geometry([Number](https://github.com/iluha168/h/wiki/Number-class))
 
