@@ -5,4 +5,4 @@ Is not set. This class is mostly used internally and as a default return value.
 This class does not have a literal.
 ## Methods
 * ### [String](https://github.com/iluha168/h/wiki/String-class) [Uninitialized](https://github.com/iluha168/h/wiki/Uninitialized-class).toString()
-Returns a [String](https://github.com/iluha168/h/wiki/String-class) containing ``"null"``
+Returns a [String](https://github.com/iluha168/h/wiki/String-class) containing "null"
