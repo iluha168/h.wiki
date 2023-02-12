@@ -10,8 +10,6 @@ Expressions get evaluated and put into the array in the specified order.
 ## Methods
 * ### [Uninitialized](https://github.com/iluha168/h/wiki/Uninitialized-class) [Array](https://github.com/iluha168/h/wiki/Array-class).constructor([...anything])
 Creates an array from all the passed objects.
-* ### [Uninitialized](https://github.com/iluha168/h/wiki/Uninitialized-class) [Array](https://github.com/iluha168/h/wiki/Array-class).destructor()
-Does nothing. Returns the passed object.
 * ### [String](https://github.com/iluha168/h/wiki/String-class) [Array](https://github.com/iluha168/h/wiki/Array-class).toString()
 Returns all objects as strings, separated with ``,`` within square brackets (``[`` and ``]``).
 <!-- -->
