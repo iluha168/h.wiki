@@ -10,8 +10,6 @@ Self-explanatory.
 ## Methods
 * ### [Uninitialized](https://github.com/iluha168/h/wiki/Uninitialized-class) [Boolean](https://github.com/iluha168/h/wiki/Boolean-class).constructor()
 Assigns false to the passed object.
-* ### [Uninitialized](https://github.com/iluha168/h/wiki/Uninitialized-class) [Boolean](https://github.com/iluha168/h/wiki/Boolean-class).destructor()
-Does nothing. Returns the passed object.
 * ### [String](https://github.com/iluha168/h/wiki/String-class) [Boolean](https://github.com/iluha168/h/wiki/Boolean-class).toString()
 Returns "true" or "false" depending on the [value](https://github.com/iluha168/h/wiki/Boolean-class#value).
 * ### [Boolean](https://github.com/iluha168/h/wiki/Boolean-class) [Boolean](https://github.com/iluha168/h/wiki/Boolean-class).not()
