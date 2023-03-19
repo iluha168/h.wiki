@@ -10,5 +10,5 @@ _Note: listed in chronological order!_
 * ### [Boolean](https://github.com/iluha168/h/wiki/Boolean-class)
 * ### [Array](https://github.com/iluha168/h/wiki/Array-class)
 ## Classes that stay on the event loop:
-These classes do not get destroyed with the local scope. Instead they have a specific condition when to destruct.
+Objects instantiated from these classes do not get destroyed with the local scope. Instead they have a specific condition when to destruct.
 * [Window](https://github.com/iluha168/h/wiki/Window-class) - needs to be closed by user or the script
